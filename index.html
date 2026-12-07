@@ -38,6 +38,7 @@
           <a href="#about">About</a>
           <ul class="nav__sub">
             <li><a href="#about">The lab</a></li>
+            <li><a href="#spin-offs">Start-ups &amp; spin-offs</a></li>
             <li><a href="#house"><span lang="de">Haus der Robotik</span></a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
@@ -88,10 +89,9 @@
             <li><a href="hannes-hoeppner.html">Hannes H&ouml;ppner</a></li>
             <li><a href="rafid-abyaad.html">Rafid Abyaad</a></li>
             <li><a href="linnea-jakob.html">Linn&eacute;a Jakob</a></li>
-            <li><a href="steffen-puhlmann.html">Steffen Puhlmann</a></li>
             <li><a href="ranjit-santhanaraman.html">Ranjit Santhanaraman</a></li>
             <li><a href="felix-schlueter.html">Felix Schl&uuml;ter</a></li>
-            <li><a href="adrian-sieler.html">Adrian Sieler</a></li>
+            <li><a href="#alumni">Alumni</a></li>
           </ul>
         </li>
       </ul>
@@ -133,6 +133,15 @@
   <section class="news-home" id="news" aria-labelledby="latest-news-heading">
     <div class="container">
       <div class="news-heading"><div><span class="section__label">News</span><h2 id="latest-news-heading">Latest from the lab</h2></div><a class="news-text-link" href="news.html">All news <span aria-hidden="true">→</span></a></div>
+      <article class="news-row news-row--illustrated">
+        <div class="news-row__meta"><time datetime="2026-12-04">4 Dec 2026</time><span>Projects</span></div>
+        <div class="news-row__body">
+          <h3><a href="news-capandji-sprind.html">Our spin-off Capandji joins SPRIND’s Next Frontier Robotics Challenge</a></h3>
+          <p>Steffen Puhlmann and Adrian Sieler are taking the SIRo Soft Hand into the challenge’s hardware track.</p>
+          <a class="news-text-link" href="news-capandji-sprind.html" aria-label="Read more: Our spin-off Capandji joins SPRIND’s Next Frontier Robotics Challenge">Read more <span aria-hidden="true">→</span></a>
+        </div>
+        <img class="news-row__image" src="images/capandji-hand.jpg" width="1376" height="768" alt="Front rendering of the Capandji Hand with an open palm and tendons running down the forearm." loading="lazy">
+      </article>
       <article class="news-row" data-news-event data-start="2026-11-06T13:00:00+01:00" data-end="2026-11-08T19:00:00+01:00">
         <div class="news-row__meta"><time datetime="2026-10-27">27 Oct 2026</time><span>Events</span><span class="news-status" data-event-status hidden></span></div>
         <div class="news-row__body">
@@ -306,7 +315,7 @@
       <div class="platforms-grid reveal-stagger">
         <div class="platform-card">
           <div class="platform-card__image">
-            <img src="images/siro-softhand.jpg" alt="SIRo Soft Hand, tendon-driven anthropomorphic hand with variable stiffness" loading="lazy" width="3000" height="2000">
+            <img class="hand-detail" src="images/siro-hand-front.webp" alt="Open palm and articulated fingers of the SIRo Soft Hand" loading="lazy" width="840" height="1118">
           </div>
           <div class="platform-card__body">
             <h3 class="platform-card__title"><a href="softhand.html">SIRo Soft Hand</a></h3>
@@ -372,7 +381,7 @@
             </div>
           </div>
           <div class="ecosystem__card ecosystem__card--topic">
-            <div class="ecosystem__thumb"><img src="images/thumb-softhand.jpg" alt="The SIRo Soft Hand, a tendon-driven anthropomorphic hand" loading="lazy" width="420" height="280"></div>
+            <div class="ecosystem__thumb"><img class="hand-detail" src="images/siro-hand-front.webp" alt="Open palm of the SIRo Soft Hand" loading="lazy" width="840" height="1118"></div>
             <div class="ecosystem__card-body">
               <h3><a href="softhand.html">SIRo Soft Hand</a></h3>
               <p>Compliant hand and wrist, integration on one arm in progress</p>
@@ -458,25 +467,25 @@
           <span class="project-card__funder">DFG &middot; <span lang="de">Gro&szlig;ger&auml;teinitiative</span> HAW &middot; 533327659 &middot; 07/2024&ndash;06/2028</span>
           <h3 class="project-card__title"><a href="https://www.bht-berlin.de/4822" target="_blank" rel="noopener">tele.interaction</a></h3>
           <p class="project-card__desc">Infrastructure for research on soft manipulation and visuo-haptic teleoperation, including <a class="reference-link" href="tiago.html">TIAGo Pro</a> and collaborative robot arms. The project investigates applications in <a class="reference-link" href="greenhouse.html">greenhouse</a> harvesting, university teaching and <a class="reference-link" href="ambulatory-care.html">ambulatory care</a>.</p>
-            <p class="project-card__people"><a href="steffen-puhlmann.html">Steffen Puhlmann</a> &middot; <a href="ranjit-santhanaraman.html">Ranjit Santhanaraman</a> &middot; <a href="rafid-abyaad.html">Rafid Abyaad</a> &middot; <a href="felix-schlueter.html">Felix Schl&uuml;ter</a></p>
+            <p class="project-card__people"><a href="steffen-puhlmann.html">Steffen Puhlmann</a> (alumnus) &middot; <a href="ranjit-santhanaraman.html">Ranjit Santhanaraman</a> &middot; <a href="rafid-abyaad.html">Rafid Abyaad</a> &middot; <a href="felix-schlueter.html">Felix Schl&uuml;ter</a></p>
         </div>
         <div class="project-card" id="p-appl-fm">
           <span class="project-card__funder">DFG &middot; <span lang="de">Forschungsimpulse</span> HAW &middot; 528483508 &middot; 04/2024&ndash;03/2029</span>
           <h3 class="project-card__title"><a href="https://foundationmodels.bht-berlin.de/" target="_blank" rel="noopener">APPL-FM</a></h3>
           <p class="project-card__desc">The Berlin Initiative for Applied Foundation Model Research brings together robotics, quantitative biology and predictive medicine. SIRo contributes research on data-efficient <a class="reference-link" href="movement-primitives.html">learning from demonstration</a> for dexterous manipulation, including reusable <a class="reference-link" href="movement-primitives.html">movement primitives</a>.</p>
-            <p class="project-card__people"><a href="steffen-puhlmann.html">Steffen Puhlmann</a></p>
+            <p class="project-card__people"><a href="steffen-puhlmann.html">Steffen Puhlmann</a> (alumnus)</p>
         </div>
         <div class="project-card" id="p-robo4care">
           <span class="project-card__funder">State of Berlin &middot; IFAF Verbund &middot; 01/2026&ndash;12/2027</span>
           <h3 class="project-card__title"><a href="https://www.ifaf-berlin.de/projekte/robo4care/" target="_blank" rel="noopener">Robo4Care</a></h3>
           <p class="project-card__desc">SIRo develops teleoperated assistance for medication preparation, with a focus on <a class="reference-link" href="ambulatory-care.html">ambulatory care</a>. Exoskeleton research is conducted by another laboratory within the wider <a class="reference-link" href="ambulatory-care.html">Robo4Care</a> project. Partners include ASH Berlin, HTW Berlin, Fraunhofer IZM/IPK, Johannesstift Diakonie and IFA/DGUV.</p>
-            <p class="project-card__people"><a href="linnea-jakob.html">Linn&eacute;a Jakob</a> &middot; <a href="felix-schlueter.html">Felix Schl&uuml;ter</a> &middot; <a href="steffen-puhlmann.html">Steffen Puhlmann</a></p>
+            <p class="project-card__people"><a href="linnea-jakob.html">Linn&eacute;a Jakob</a> &middot; <a href="felix-schlueter.html">Felix Schl&uuml;ter</a> &middot; <a href="steffen-puhlmann.html">Steffen Puhlmann</a> (alumnus)</p>
         </div>
         <div class="project-card" id="p-siro-aemp">
           <span class="project-card__funder">State of Berlin &middot; ProValid &middot; from 04/2026</span>
           <h3 class="project-card__title"><a href="siro-aemp.html">SIRo-AEMP</a></h3>
           <p class="project-card__desc">The project investigates the <a class="reference-link" href="softhand.html">SIRo Soft Hand</a> for handling surgical instruments before machine cleaning. Target tasks include separating instruments, opening hinged tools and placing them in washing baskets. Initial grasps have been demonstrated. Industry partner: enamentis GmbH.</p>
-            <p class="project-card__people"><a href="steffen-puhlmann.html">Steffen Puhlmann</a> &middot; <a href="adrian-sieler.html">Adrian Sieler</a></p>
+            <p class="project-card__people"><a href="steffen-puhlmann.html">Steffen Puhlmann</a> (alumnus) &middot; <a href="adrian-sieler.html">Adrian Sieler</a> (alumnus)</p>
 
         </div>
       </div>
@@ -587,19 +596,6 @@
         </div>
         <div class="team-card">
           <div class="team-card__image">
-            <img src="thumbs/st_puh.png" alt="Steffen Puhlmann" loading="lazy" width="200" height="200">
-          </div>
-          <h3 class="team-card__name"><a href="steffen-puhlmann.html">Steffen Puhlmann</a></h3>
-          <p class="team-card__role">PhD Researcher</p>
-          <p class="team-card__focus">Soft Robotic Hands, Soft Dexterous Manipulation</p>
-          <p class="team-card__projects"><span>Projects:</span> <a class="reference-link" href="siro-aemp.html">SIRo-AEMP</a> &middot; <a class="reference-link" href="https://foundationmodels.bht-berlin.de/">APPL-FM</a></p>
-          <div class="team-card__links">
-            <a href="mailto:Steffen.Puhlmann@bht-berlin.de">Email</a>
-            <a href="https://orcid.org/0000-0002-3821-2127" target="_blank" rel="noopener">ORCID</a>
-          </div>
-        </div>
-        <div class="team-card">
-          <div class="team-card__image">
             <img src="images/ranjit-santhanaraman.1024x1024.jpg" alt="Ranjit Santhanaraman" loading="lazy" width="1024" height="1024">
           </div>
           <h3 class="team-card__name"><a href="ranjit-santhanaraman.html">Ranjit Santhanaraman</a></h3>
@@ -625,19 +621,6 @@
         </div>
         <div class="team-card">
           <div class="team-card__image">
-            <img src="images/Adrian%20Sieler.jpg" alt="Adrian Sieler" loading="lazy" decoding="async" width="400" height="400">
-          </div>
-          <h3 class="team-card__name"><a href="adrian-sieler.html">Adrian Sieler</a></h3>
-          <p class="team-card__role">Researcher</p>
-          <p class="team-card__focus">Soft Robotic Hands, <a class="reference-link" href="siro-aemp.html">Instrument Reprocessing</a></p>
-          <p class="team-card__projects"><span>Projects:</span> <a class="reference-link" href="siro-aemp.html">SIRo-AEMP</a></p>
-          <div class="team-card__links">
-            <a href="mailto:Adrian.Sieler@bht-berlin.de">Email</a>
-            <a href="https://orcid.org/0009-0005-6494-7433" target="_blank" rel="noopener">ORCID</a>
-          </div>
-        </div>
-        <div class="team-card">
-          <div class="team-card__image">
             <img src="images/TIAGo.jpg" alt="TIAGo Pro" style="object-fit:cover;" loading="lazy" width="500" height="540">
           </div>
           <h3 class="team-card__name"><a href="tiago.html">TIAGo Pro</a></h3>
@@ -645,6 +628,52 @@
           <p class="team-card__focus">Member since 06/2025</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="alumni" aria-labelledby="alumni-heading">
+    <div class="container">
+      <h2 class="section__title" id="alumni-heading">Alumni</h2>
+      <div class="team-grid alumni-grid">
+        <div class="team-card">
+          <div class="team-card__image">
+            <img src="thumbs/st_puh.png" alt="Steffen Puhlmann" loading="lazy" width="200" height="200">
+          </div>
+          <h3 class="team-card__name"><a href="steffen-puhlmann.html">Steffen Puhlmann</a></h3>
+          <p class="team-card__role">PhD Researcher &middot; 2021–2026</p>
+          <p class="team-card__focus">Soft Robotic Hands, Soft Dexterous Manipulation</p>
+          <p class="team-card__projects"><span>Projects:</span> <a class="reference-link" href="siro-aemp.html">SIRo-AEMP</a> &middot; <a class="reference-link" href="https://foundationmodels.bht-berlin.de/">APPL-FM</a></p>
+          <div class="team-card__links">
+            <a href="https://orcid.org/0000-0002-3821-2127" target="_blank" rel="noopener">ORCID</a>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-card__image">
+            <img src="images/Adrian%20Sieler.jpg" alt="Adrian Sieler" loading="lazy" decoding="async" width="400" height="400">
+          </div>
+          <h3 class="team-card__name"><a href="adrian-sieler.html">Adrian Sieler</a></h3>
+          <p class="team-card__role">Researcher &middot; 2026</p>
+          <p class="team-card__focus">Soft Robotic Hands, <a class="reference-link" href="siro-aemp.html">Instrument Reprocessing</a></p>
+          <p class="team-card__projects"><span>Projects:</span> <a class="reference-link" href="siro-aemp.html">SIRo-AEMP</a></p>
+          <div class="team-card__links">
+            <a href="https://orcid.org/0009-0005-6494-7433" target="_blank" rel="noopener">ORCID</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="spin-offs" aria-labelledby="spin-offs-heading">
+    <div class="container">
+      <h2 class="section__title" id="spin-offs-heading">Start-ups &amp; spin-offs</h2>
+      <article class="spin-off">
+        <img src="images/capandji-hand.jpg" alt="Front rendering of the Capandji Hand with its palm open." width="1376" height="768" loading="lazy">
+        <div>
+          <h3>Capandji</h3>
+          <p>At Capandji, our alumni <a href="steffen-puhlmann.html">Steffen Puhlmann</a> and <a href="adrian-sieler.html">Adrian Sieler</a> are developing a robotic hand for industry. It builds on our <a href="softhand.html">SIRo Soft Hand</a>, whose fingers can yield around a fragile object or stiffen for a firmer grip.</p>
+          <a class="news-text-link" href="https://capandji.com/">Visit Capandji <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -755,16 +784,16 @@
             <li><a href="hannes-hoeppner.html">Hannes H&ouml;ppner</a></li>
             <li><a href="rafid-abyaad.html">Rafid Abyaad</a></li>
             <li><a href="linnea-jakob.html">Linn&eacute;a Jakob</a></li>
-            <li><a href="steffen-puhlmann.html">Steffen Puhlmann</a></li>
             <li><a href="ranjit-santhanaraman.html">Ranjit Santhanaraman</a></li>
             <li><a href="felix-schlueter.html">Felix Schl&uuml;ter</a></li>
-            <li><a href="adrian-sieler.html">Adrian Sieler</a></li>
+            <li><a href="#alumni">Alumni</a></li>
           </ul>
         </div>
         <div>
           <h3>More</h3>
           <ul class="footer__links">
             <li><a href="news.html">News</a></li>
+            <li><a href="#spin-offs">Start-ups &amp; spin-offs</a></li>
             <li><a href="publications.html">Publications</a></li>
             <li><a href="robotics-project.html">Student Robotics Project</a></li>
             <li><a href="index.html#team">Team</a></li>

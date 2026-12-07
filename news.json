@@ -1,5 +1,33 @@
 [
   {
+    "slug": "news-capandji-sprind",
+    "published": "2026-12-04",
+    "category": "Projects",
+    "title": "Our spin-off Capandji joins SPRIND’s Next Frontier Robotics Challenge",
+    "summary": "Steffen Puhlmann and Adrian Sieler are taking the SIRo Soft Hand into the challenge’s hardware track.",
+    "intro": "Capandji, a spin-off from our lab, is one of 15 teams selected for SPRIND’s Next Frontier Robotics Challenge. Our alumni Steffen Puhlmann and Adrian Sieler will develop the Capandji Hand from the SIRo Soft Hand. The team could receive up to €7.2 million if it advances through all stages of the challenge.",
+    "image": {
+      "src": "images/capandji-hand.jpg",
+      "width": 1376,
+      "height": 768,
+      "alt": "Front rendering of the Capandji Hand with an open palm and tendons running down the forearm.",
+      "caption": "The Capandji Hand, based on the SIRo Soft Hand."
+    },
+    "sections": [
+      {
+        "title": "From our lab to Capandji",
+        "paragraphs": [
+          "<a href=\"steffen-puhlmann.html\">Steffen</a> designed and built the <a href=\"softhand.html\">SIRo Soft Hand</a> in our lab. Its fingers can yield on contact or stiffen to hold an object securely. <a href=\"adrian-sieler.html\">Adrian</a> investigated how the hand could handle surgical instruments. Students in BHT’s Humanoid Robotics programme helped develop the prototypes.",
+          "At SIRo Lab, we are adapting the hand for <a href=\"tiago.html\">TIAGo Pro</a>. One task we want to study is tending tomato plants in our greenhouse. BHT will also contribute to Capandji’s work in the challenge as a subcontractor."
+        ]
+      }
+    ],
+    "sources": [
+      { "label": "BHT press release (in German)", "url": "https://www.bht-berlin.de/232/article/10673" },
+      { "label": "Capandji", "url": "https://capandji.com/" }
+    ]
+  },
+  {
     "slug": "news-berlin-science-week-2026",
     "published": "2026-10-27",
     "category": "Events",

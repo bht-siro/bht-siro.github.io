@@ -1513,6 +1513,48 @@ h4 { font-size: var(--fs-lg); }
   color: var(--color-accent);
 }
 
+.alumni-grid {
+  max-width: 42rem;
+}
+
+.spin-off, .hand-portrait {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-xl);
+}
+
+.spin-off img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--border-radius-lg);
+}
+
+.spin-off h3, .spin-off p {
+  margin-bottom: var(--space-sm);
+}
+
+.hand-portrait {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 24rem);
+}
+
+.hand-portrait .figure {
+  margin: 0;
+  max-width: 24rem;
+}
+
+.hand-detail {
+  object-position: center top;
+}
+
+@media (max-width: 700px) {
+  .spin-off, .hand-portrait {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-md);
+  }
+}
+
 .team-card__image {
   width: 140px;
   height: 140px;
@@ -1902,6 +1944,10 @@ h4 { font-size: var(--fs-lg); }
 .news-text-link { display: inline-flex; align-items: center; gap: 9px; padding: 5px 0; color: var(--color-accent-dark); font-size: .9rem; font-weight: 600; }
 .news-row { display: grid; grid-template-columns: 124px minmax(0, 1fr); gap: 32px; padding: 23px 0; border-top: 1px solid var(--color-border); }
 .news-row:last-child { padding-bottom: 0; }
+.news-row--illustrated { grid-template-columns: 124px minmax(0, 1fr) minmax(120px, 23%); }
+.news-row__image, .news-photo__image { display: block; width: 100%; height: auto; border-radius: var(--border-radius); }
+.news-photo { margin: 0 0 var(--space-lg); }
+.news-photo figcaption { margin-top: var(--space-xs); color: var(--color-text-light); font-size: var(--fs-sm); }
 .news-row__meta { display: flex; flex-direction: column; align-items: start; gap: 3px; font-size: .8rem; color: var(--color-text-light); }
 .news-status { display: inline-block; width: fit-content; padding: 2px 9px; margin-top: 8px; border-radius: 3px; background: var(--color-accent-subtle); color: var(--color-accent-dark); font-size: .73rem; font-weight: 600; }
 .news-status--past { background: var(--color-bg-alt); color: var(--color-text-light); }
@@ -1958,6 +2004,7 @@ h4 { font-size: var(--fs-lg); }
   .news-heading { align-items: start; gap: 16px; flex-wrap: wrap; }
   .news-heading h2 { font-size: 1.6rem; }
   .news-row { grid-template-columns: 1fr; gap: 12px; padding: 20px 0; }
+  .news-row__image { max-width: 22rem; }
   .news-row__meta { flex-direction: row; align-items: center; flex-wrap: wrap; gap: 8px 14px; }
   .news-row__meta .news-status { margin: 0; }
   .news-row__body h3 { font-size: 1.22rem; }

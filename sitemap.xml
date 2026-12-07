@@ -37,7 +37,7 @@
   <lastmod>2026-09-30</lastmod></url>
   <url>
     <loc>https://siro-lab.de/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -108,12 +108,17 @@
   </url>
   <url>
     <loc>https://siro-lab.de/news.html</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://siro-lab.de/news-berlin-science-week-2026.html</loc>
     <lastmod>2026-10-27</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://siro-lab.de/news-capandji-sprind.html</loc>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.6</priority>
   </url>
 </urlset>

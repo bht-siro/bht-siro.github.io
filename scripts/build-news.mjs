@@ -47,19 +47,23 @@ const eventAttributes = event => event ? ` data-news-event data-start="${escape(
 const status = (full = false) => `<span class="news-status" data-event-status${full ? ' data-show-past' : ''} hidden></span>`;
 const itemLink = item => `${item.slug}.html`;
 
+function newsImage(photo, className) {
+  return `<img class="${className}" src="${escape(photo.src)}" width="${photo.width}" height="${photo.height}" alt="${escape(photo.alt)}" loading="lazy">`;
+}
+
 function row(item) {
-  return `<article class="news-row"${eventAttributes(item.event)}>
+  return `<article class="news-row${item.image ? ' news-row--illustrated' : ''}"${eventAttributes(item.event)}>
         <div class="news-row__meta"><time datetime="${item.published}">${formatDate(item.published)}</time><span>${escape(item.category)}</span>${item.event ? status() : ''}</div>
         <div class="news-row__body">
           <h3><a href="${itemLink(item)}">${escape(item.title)}</a></h3>
-          <p>${escape(item.summary)}</p>
-          ${item.event ? `<p class="news-row__event">${escape(item.event.dateLabel)} · ${escape(item.event.venueShort)}</p>` : ''}
+          <p>${escape(item.summary)}</p>${item.event ? `\n          <p class="news-row__event">${escape(item.event.dateLabel)} · ${escape(item.event.venueShort)}</p>` : ''}
           <a class="news-text-link" href="${itemLink(item)}" aria-label="Read more: ${escape(item.title)}">Read more <span aria-hidden="true">→</span></a>
-        </div>
+        </div>${item.image ? '\n        ' + newsImage(item.image, 'news-row__image') : ''}
       </article>`;
 }
 
 function page({ title, description, file, content, article }) {
+  const socialImage = (article ?? entries[0])?.image?.src ?? 'media/posters/social-care.jpg';
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -73,11 +77,11 @@ function page({ title, description, file, content, article }) {
   <meta property="og:site_name" content="SIRo Lab">
   <meta property="og:title" content="${escape(title)} · SIRo Lab">
   <meta property="og:description" content="${escape(description)}">
-  <meta property="og:image" content="https://siro-lab.de/media/posters/social-care.jpg">
+  <meta property="og:image" content="https://siro-lab.de/${escape(socialImage)}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escape(title)} · SIRo Lab">
   <meta name="twitter:description" content="${escape(description)}">
-  <meta name="twitter:image" content="https://siro-lab.de/media/posters/social-care.jpg">
+  <meta name="twitter:image" content="https://siro-lab.de/${escape(socialImage)}">
   ${article ? `<meta property="article:published_time" content="${article.published}">` : ''}
   <link rel="icon" type="image/png" href="images/logo-icon-only-dark.png">
   <link rel="stylesheet" href="style.css">
@@ -123,6 +127,8 @@ write('news.html', page({
 for (const item of entries) {
   const event = item.event;
   const media = item.media;
+  const photo = item.image;
+  const photoFigure = photo ? `<figure class="news-photo">${newsImage(photo, 'news-photo__image')}<figcaption>${escape(photo.caption)}</figcaption></figure>` : '';
   const videoId = `${item.slug}-video`;
   const mediaFigure = media ? `<figure class="film news-article-media">
             <div class="film__screen">
@@ -156,7 +162,7 @@ for (const item of entries) {
         <div class="news-article-body">
           ${event ? '<p class="news-ended" data-event-ended hidden>This event has ended. The announcement and visitor information below are retained for reference.</p>' : ''}
           ${mediaFigure}
-          <p class="news-lead">${escape(item.intro)}</p>
+          <p class="news-lead">${escape(item.intro)}</p>${photoFigure ? '\n          ' + photoFigure : ''}
           ${item.sections.map(section => `<section><h2>${escape(section.title)}</h2>${section.paragraphs.map(paragraph => `<p>${paragraph}</p>`).join('\n')}</section>`).join('\n')}
           <div class="news-sources"><p>Further information</p><ul>${item.sources.map(source => `<li><a href="${escape(source.url)}">${escape(source.label)} <span aria-hidden="true">↗</span></a></li>`).join('')}</ul></div>
         </div>
