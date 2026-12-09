@@ -102,6 +102,9 @@
     .pub-entry:last-child {
       border-bottom: none;
     }
+    .pub-entry[id] {
+      scroll-margin-top: 85px;
+    }
     .pub-type {
       display: inline-flex;
       align-items: center;
@@ -360,6 +363,23 @@
 
     <section class="pub-section" id="lab-work">
       <h2 class="pub-year">Work of the SIRo Lab</h2>
+
+      <div class="pub-entry" id="siro-digit">
+        <span class="pub-type pub-type--journal">J</span>
+        <div>
+          <div class="pub-title"><a href="https://ieeexplore.ieee.org/document/11831613" target="_blank" rel="noopener">SIRo Digit: A Simple Dexterous Robot Finger with Variable Stiffness</a></div>
+          <div class="pub-authors"><strong><a class="reference-link" href="steffen-puhlmann.html">S. Puhlmann</a></strong>, <strong>R. Buchwald</strong>, M. Grebenstein, A. Albu-Sch&auml;ffer, <strong><a class="reference-link" href="hannes-hoeppner.html">H. H&ouml;ppner</a></strong></div>
+          <div class="pub-venue">IEEE Robotics and Automation Letters (RA-L), Early Access, 2026</div>
+          <span class="pub-mark">SIRo + DLR</span>
+          <div class="pub-links">
+            <a class="pub-link" href="https://doi.org/10.1109/LRA.2026.3761627" target="_blank" rel="noopener">DOI</a>
+            <a class="pub-link" href="https://ieeexplore.ieee.org/document/11831613" target="_blank" rel="noopener">IEEE Xplore</a>
+            <a class="pub-link" href="softhand.html#siro-digit">Explore the finger</a>
+            <button class="pub-abstract-toggle" onclick="this.nextElementSibling.classList.toggle('is-open'); this.textContent = this.nextElementSibling.classList.contains('is-open') ? 'Hide summary' : 'Summary'">Summary</button>
+            <div class="pub-abstract">Six tendons drive a four-degree-of-freedom robotic finger. Changing the preload in its elastic Bowden cables selects how readily the finger yields on contact. In manipulation experiments, switching stiffness modes changed the outcome even when the finger received the same motion command.</div>
+          </div>
+        </div>
+      </div>
 
       <div class="pub-entry">
         <span class="pub-type pub-type--journal">PP</span>

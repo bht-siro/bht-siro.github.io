@@ -37,7 +37,7 @@
   <lastmod>2026-09-30</lastmod></url>
   <url>
     <loc>https://siro-lab.de/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://siro-lab.de/publications.html</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -79,13 +79,14 @@
   </url>
   <url>
     <loc>https://siro-lab.de/softhand.html</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://siro-lab.de/steffen-puhlmann.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.5</priority>
-  <lastmod>2026-09-30</lastmod></url>
+  </url>
   <url>
     <loc>https://siro-lab.de/teaching.html</loc>
     <lastmod>2026-10-05</lastmod>
@@ -108,7 +109,7 @@
   </url>
   <url>
     <loc>https://siro-lab.de/news.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -119,6 +120,11 @@
   <url>
     <loc>https://siro-lab.de/news-capandji-sprind.html</loc>
     <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://siro-lab.de/news-siro-digit.html</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>0.6</priority>
   </url>
 </urlset>

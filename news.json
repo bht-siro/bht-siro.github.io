@@ -1,5 +1,33 @@
 [
   {
+    "slug": "news-siro-digit",
+    "published": "2026-12-09",
+    "category": "Publications",
+    "title": "IEEE RA-L accepts our paper on SIRo Digit",
+    "summary": "SIRo Lab alumnus Steffen Puhlmann is the first author of our paper on the variable-stiffness finger of the SIRo Soft Hand. The paper is now available on IEEE Xplore.",
+    "intro": "IEEE Robotics and Automation Letters has accepted our paper “SIRo Digit: A Simple Dexterous Robot Finger with Variable Stiffness”. It is now available in Early Access on IEEE Xplore. First author Steffen Puhlmann is a SIRo Lab alumnus who designed and built the SIRo Soft Hand.",
+    "image": {
+      "src": "images/siro-digit-prototype.webp",
+      "width": 2227,
+      "height": 1253,
+      "alt": "Translucent articulated robot finger on a mount, with Bowden cables running to a separate bank of motors.",
+      "caption": "The SIRo Digit prototype. Six motors drive the finger through tendons, allowing the motors to sit outside the finger. Figure 1, Puhlmann et al. (© 2026 IEEE)."
+    },
+    "sections": [
+      {
+        "title": "One finger of the SIRo Soft Hand",
+        "paragraphs": [
+          "In the paper, <a href=\"steffen-puhlmann.html\">Steffen Puhlmann</a>, Robin Buchwald, Markus Grebenstein, Alin Albu-Schäffer and Hannes Höppner describe how they adapted the lab’s variable-stiffness Bowden cable mechanism to a finger with four degrees of freedom. Adjusting the preload on springs in three tendon paths gives the finger 18 stiffness modes.",
+          "One experiment shows what this means in practice. We gave the finger the same movement command against a 180-gram stone. In the soft setting, the finger bent around the stone and left it in place. In the stiff setting, it pushed the stone nearly seven centimetres on average."
+        ]
+      }
+    ],
+    "sources": [
+      { "label": "Explore SIRo Digit on the SIRo Soft Hand page", "url": "softhand.html#siro-digit" },
+      { "label": "Read the paper on IEEE Xplore", "url": "https://ieeexplore.ieee.org/document/11831613" }
+    ]
+  },
+  {
     "slug": "news-capandji-sprind",
     "published": "2026-12-04",
     "category": "Projects",

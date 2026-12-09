@@ -1397,6 +1397,11 @@ h4 { font-size: var(--fs-lg); }
   inset: 0;
 }
 
+.project-card p a {
+  position: relative;
+  z-index: 1;
+}
+
 .project-card__funder {
   display: inline-block;
   font-size: var(--fs-xs);

@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SIRo Soft Hand &middot; SIRo Lab</title>
-  <meta name="description" content="The SIRo Soft Hand: research on variable-stiffness actuation, programmable fingertip compliance and contact-rich manipulation.">
-  <meta name="content-reviewed" content="2026-10-26">
+  <meta name="description" content="Explore the SIRo Soft Hand and SIRo Digit experiments on how finger stiffness and fingertip geometry shape contact with objects.">
+  <meta name="content-reviewed" content="2026-12-09">
   <link rel="canonical" href="https://siro-lab.de/softhand.html">
   <meta property="og:url" content="https://siro-lab.de/softhand.html">
   <link rel="stylesheet" href="style.css">
@@ -50,6 +50,9 @@
     .hand-study { scroll-margin-top: 100px; }
     .hand-study__grid { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.25fr); gap: var(--space-xl); align-items: start; }
     .hand-study__text p { max-width: 58ch; }
+    .digit-study .figure { margin: 0; }
+    .digit-study .hand-study__grid + .hand-study__grid { margin-top: var(--space-lg); }
+    .digit-study .hand-study__text h3 { margin-top: 0; }
     .hand-video { margin: 0; min-width: 0; }
     .hand-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #10151b; border: 1px solid var(--color-border); border-radius: var(--border-radius-lg); }
     .hand-video figcaption { margin-top: 0.9rem; font-size: var(--fs-sm); line-height: 1.6; color: var(--color-text-light); }
@@ -160,6 +163,7 @@
         <a href="#grasping">Grasping &darr;</a>
         <a href="#teleoperation">Teleoperation &darr;</a>
         <a href="#robustness">Robustness &darr;</a>
+        <a href="#siro-digit">SIRo Digit &darr;</a>
         <a href="#fingertip-compliance">Fingertip deformation &darr;</a>
         <a href="#vsb">Variable-stiffness actuation &darr;</a>
       </div>
@@ -218,6 +222,33 @@
     </div>
   </section>
 
+  <section class="content-section hand-study digit-study" id="siro-digit" aria-labelledby="digit-heading">
+    <div class="container">
+      <h2 id="digit-heading">SIRo Digit, one finger of the SIRo Soft Hand</h2>
+      <div class="hand-study__grid">
+        <div class="hand-study__text">
+          <h3>How does finger stiffness change what happens on contact?</h3>
+          <p>We adapted the <a class="reference-link" href="#vsb">VSB mechanism</a> from a single joint to a finger with four degrees of freedom. Six motors pull opposing tendons through Bowden cables. By adjusting how far springs in three tendon paths are compressed before contact, we can select one of 18 stiffness modes.</p>
+        </div>
+        <figure class="figure">
+          <img src="images/siro-digit-prototype.webp" alt="Translucent articulated finger on a mount, with Bowden cables leading to a separate bank of motors." loading="lazy" width="2227" height="1253">
+          <figcaption>The motors sit outside the finger. The springs sit close to the joints they actuate. Figure 1, Puhlmann et al. (&copy; 2026 IEEE).</figcaption>
+        </figure>
+      </div>
+      <div class="hand-study__grid">
+        <div class="hand-study__text">
+          <h3>One movement, three stiffness settings</h3>
+          <p>We fixed the finger to a stand and replayed the same movement against a 180&nbsp;g stone. With the whole finger set soft, the joints bent around the stone and it stayed in place. In the intermediate setting, the tip joint bent back and the stone shifted slightly. With the finger set stiff, it pushed the stone across the surface.</p>
+          <a class="media-link" href="https://ieeexplore.ieee.org/document/11831613">Read the paper on IEEE Xplore &rarr;</a>
+        </div>
+        <figure class="figure">
+          <img src="images/siro-digit-manipulation.webp" alt="Four photo sequences show the finger moving freely, then touching the same stone in soft, intermediate and stiff settings." loading="lazy" width="2153" height="1183">
+          <figcaption>Across five trials per setting, the stone moved an average of <strong>0.0&nbsp;mm</strong> in the soft setting (LLL), <strong>11.8&nbsp;mm</strong> in the intermediate setting (LML) and <strong>68.2&nbsp;mm</strong> in the stiff setting (HHH). Figure 8, Puhlmann et al. (&copy; 2026 IEEE). <a href="images/siro-digit-manipulation.webp">View full-size figure</a></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
   <section class="content-section hand-study" id="fingertip-compliance" aria-labelledby="fingertip-heading">
     <div class="container">
       <span class="section__label">Morphological computation</span>
@@ -249,7 +280,7 @@
       <div class="hand-study__grid">
         <div class="hand-study__text">
           <p>The VSB mechanism combines opposing tendon drives, Bowden cables and compression springs to adjust a joint&rsquo;s mechanical stiffness. Increasing preload compresses the spring series until individual springs reach their limits, producing distinct stiffness modes. The cable transmission allows the motors and elastic elements to be placed away from the joint, supporting compact hand designs.</p>
-          <p>The published experiments evaluate a single-joint mechanism with a set of stiffness modes. We characterised its passive deflection and contact torques, and compared analytical and data-driven models. This work provides a basis for investigating adjustable compliance in the SIRo Soft Hand.</p>
+          <p>The published experiments evaluate a single-joint mechanism with a set of stiffness modes. We characterised its passive deflection and contact torques, and compared analytical and data-driven models. We later extended this mechanism to tendons that span several joints in <a class="reference-link" href="#siro-digit">SIRo Digit</a>.</p>
         </div>
         <figure class="hand-video">
           <video controls playsinline preload="none" poster="images/poster-softhand-vsb.jpg" width="1920" height="1080" aria-label="Variable Stiffness based on Bowden Cables, research video" aria-describedby="vsb-video-caption">
@@ -269,7 +300,7 @@
   <section class="content-section">
     <div class="container">
       <h2>From mechanisms to manipulation</h2>
-      <p>Fingertip geometry shapes the local response at the object, while variable-stiffness actuation adjusts compliance at the joint. The SIRo Soft Hand brings these research directions together as a platform for contact-rich manipulation.</p>
+      <p>Fingertip geometry shapes how the surface deforms against an object. In SIRo Digit, tendon preload determines which joints yield as the finger moves through contact. The SIRo Soft Hand brings these research directions together as a platform for contact-rich manipulation.</p>
       <p>The hand remains under active development. <a href="siro-aemp.html">SIRo-AEMP</a> investigates its application to surgical instrument handling.</p>
       <aside class="technology-transfer spin-off" aria-labelledby="technology-transfer-heading">
         <img src="images/capandji-hand.jpg" alt="Front rendering of the Capandji Hand with its palm open." loading="lazy" width="1376" height="768">
@@ -285,6 +316,7 @@
     <div class="container">
       <h2>Related Publications</h2>
       <ul>
+        <li><strong><a class="reference-link" href="steffen-puhlmann.html">S. Puhlmann</a>, R. Buchwald</strong>, M. Grebenstein, A. Albu-Sch&auml;ffer, <strong><a class="reference-link" href="hannes-hoeppner.html">H. H&ouml;ppner</a></strong>, &ldquo;<a href="https://doi.org/10.1109/LRA.2026.3761627">SIRo Digit: A Simple Dexterous Robot Finger with Variable Stiffness</a>,&rdquo; <em>IEEE Robotics and Automation Letters</em>, Early Access, 2026.</li>
         <li><strong><a class="reference-link" href="steffen-puhlmann.html">S. Puhlmann</a>, A. Albu-Sch&auml;ffer, <a class="reference-link" href="hannes-hoeppner.html">H. H&ouml;ppner</a></strong>, &ldquo;<a href="https://doi.org/10.1109/ICRA55743.2025.11127353" target="_blank" rel="noopener">VSB: Variable Stiffness Based on Bowden Cables: A Simple Mechanism for Soft Robotic Hands</a>,&rdquo; <em>IEEE ICRA</em>, pp.&nbsp;5556&ndash;5562, 2025.</li>
         <li><strong><a class="reference-link" href="steffen-puhlmann.html">S. Puhlmann</a>, L.-C. Weber, <a class="reference-link" href="hannes-hoeppner.html">H. H&ouml;ppner</a></strong>, &ldquo;<a href="https://doi.org/10.1109/iros58592.2024.10801459" target="_blank" rel="noopener">Programming Passive Fingertip Deformation for Improved Grasping and Manipulation</a>,&rdquo; <em>IEEE/RSJ IROS</em>, pp.&nbsp;9175&ndash;9181, Abu Dhabi, 2024.</li>
         <li><strong><a class="reference-link" href="steffen-puhlmann.html">S. Puhlmann</a>, <a class="reference-link" href="hannes-hoeppner.html">H. H&ouml;ppner</a></strong>, &ldquo;<a href="https://patents.google.com/patent/DE102024129066A1/de" target="_blank" rel="noopener"><span lang="de">Passiv deformierbare Materialkomponente zur Positionierung an einem Endeffektor</span></a>,&rdquo; published patent application DE102024129066A1, applicant Berliner Hochschule f&uuml;r Technik, 2026.</li>
@@ -319,7 +351,7 @@
   </section>
   <section class="section reviewed-note">
     <div class="container">
-      <p>Research information reviewed in October 2026.</p>
+      <p>Research information reviewed in December 2026.</p>
     </div>
   </section>
   </main>
